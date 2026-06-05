@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-04T17:05:18 IST" name="Default suite" finished-at="2026-06-04T17:05:37 IST" duration-ms="18556">
+    <groups>
+    </groups>
+    <test started-at="2026-06-04T17:05:18 IST" name="Default test" finished-at="2026-06-04T17:05:37 IST" duration-ms="18556">
+      <class name="tests.ReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:21 IST" name="setup" finished-at="2026-06-04T17:05:27 IST" duration-ms="6427" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:27 IST" name="loginTest" data-provider="loginData" finished-at="2026-06-04T17:05:29 IST" duration-ms="2026" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SUCCESS]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:29 IST" name="teardown" finished-at="2026-06-04T17:05:30 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:30 IST" name="setup" finished-at="2026-06-04T17:05:31 IST" duration-ms="1393" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:31 IST" name="loginTest" data-provider="loginData" finished-at="2026-06-04T17:05:33 IST" duration-ms="1811" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong_password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[INVALID_LOGIN]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:33 IST" name="teardown" finished-at="2026-06-04T17:05:33 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:33 IST" name="setup" finished-at="2026-06-04T17:05:35 IST" duration-ms="1448" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:35 IST" name="loginTest" data-provider="loginData" finished-at="2026-06-04T17:05:37 IST" duration-ms="1962" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LOCKED]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.ReportTest@4d1c00d0]" started-at="2026-06-04T17:05:37 IST" name="teardown" finished-at="2026-06-04T17:05:37 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.ReportTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

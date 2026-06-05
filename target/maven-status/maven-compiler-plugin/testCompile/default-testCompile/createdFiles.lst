@@ -1,0 +1,17 @@
+tests\WaitTest.class
+tests\ReportTest.class
+api\BaseAPI.class
+tests\AlertTest.class
+tests\FileUploadTest.class
+tests\FrameTest.class
+tests\WebTableTest.class
+tests\ConfigReaderTest.class
+tests\WindowHandlingTest.class
+payloads\PostPayload.class
+tests\GoogleTest.class
+api\APITestBase.class
+tests\LoginPFTest.class
+tests\InventoryTest.class
+tests\OrderFlowTest.class
+tests\APITest.class
+api\UserAPI.class

@@ -1,0 +1,19 @@
+2026-05-31 16:23:46,619 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-complete.html
+2026-05-31 16:23:46,663 INFO  tests.OrderFlowTest - SUCCESS MESSAGE = Thank you for your order!
+2026-05-31 16:23:46,668 INFO  tests.OrderFlowTest - ORDER SUCCESSFUL
+2026-05-31 17:00:56,247 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-step-two.html
+2026-05-31 17:01:11,418 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-complete.html
+2026-05-31 17:01:11,510 INFO  tests.OrderFlowTest - SUCCESS MESSAGE = Thank you for your order!
+2026-05-31 17:01:11,515 INFO  tests.OrderFlowTest - ORDER SUCCESSFUL
+2026-05-31 17:08:39,644 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-complete.html
+2026-05-31 17:08:39,699 INFO  tests.OrderFlowTest - SUCCESS MESSAGE = Thank you for your order!
+2026-05-31 17:08:39,706 INFO  tests.OrderFlowTest - ORDER SUCCESSFUL
+2026-05-31 17:16:36,694 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-complete.html
+2026-05-31 17:16:36,744 INFO  tests.OrderFlowTest - SUCCESS MESSAGE = Thank you for your order!
+2026-05-31 17:16:36,750 INFO  tests.OrderFlowTest - ORDER SUCCESSFUL
+2026-05-31 17:54:00,386 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-complete.html
+2026-05-31 17:54:00,449 INFO  tests.OrderFlowTest - SUCCESS MESSAGE = Thank you for your order!
+2026-05-31 17:54:00,450 INFO  tests.OrderFlowTest - ORDER SUCCESSFUL
+2026-05-31 18:22:25,320 INFO  tests.OrderFlowTest - CURRENT URL = https://www.saucedemo.com/checkout-complete.html
+2026-05-31 18:22:25,372 INFO  tests.OrderFlowTest - SUCCESS MESSAGE = Thank you for your order!
+2026-05-31 18:22:25,375 INFO  tests.OrderFlowTest - ORDER SUCCESSFUL

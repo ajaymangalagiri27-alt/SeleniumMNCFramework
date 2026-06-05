@@ -1,0 +1,17 @@
+<suite name="CrossBrowserSuite">
+
+    <test name="Chrome">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.OrderFlowTest"/>
+        </classes>
+    </test>
+
+    <test name="Edge">
+        <parameter name="browser" value="edge"/>
+        <classes>
+            <class name="tests.OrderFlowTest"/>
+        </classes>
+    </test>
+
+</suite>
